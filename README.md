@@ -6,7 +6,7 @@
 
 Entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun.
 
-One slice of bread, three pantry ingredients, five minutes past midnight: golden toast, butter melted into every crumb, honey drizzled in slow ribbons, and a scatter of chilli flakes for slow, warm heat. Sweet, salty, and just spicy enough to keep you awake.
+One slice of bread, four pantry ingredients, five minutes past midnight: golden toast, butter melted into every crumb, honey pooling glossy into the butter — instant hot honey — and a scatter of chilli flakes and flaky sea salt for slow, warm heat. Sweet, salty, and just spicy enough to keep you awake.
 
 ## How it works
 
@@ -16,4 +16,4 @@ One slice of bread, three pantry ingredients, five minutes past midnight: golden
 node main.ts
 ```
 
-The recipe is 1–600 characters of UTF-8 text: one thick slice of white bread, salted butter, honey, and chilli flakes, with quantities and steps a first-time cook can follow with no special equipment.
+The recipe is 1–600 characters of UTF-8 text: one thick slice of white bread, salted butter, honey, chilli flakes, and flaky sea salt, with quantities and steps a first-time cook can follow with no special equipment.
